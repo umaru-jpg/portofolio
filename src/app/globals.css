@@ -24,110 +24,154 @@ body {
   cursor: none; /* Hide default browser cursor */
 }
 
-/* CUSTOM CURSOR STYLES */
-.cursor-dot {
-  width: 8px;
-  height: 8px;
-  background-color: #d8f231;
-  border: 1px solid #121212;
-  border-radius: 50%;
-  position: fixed;
-  pointer-events: none;
-  z-index: 9999;
-  transform: translate(-50%, -50%);
-  transition: width 0.3s, height 0.3s, background-color 0.3s;
-}
-.cursor-outline {
-  width: 40px;
-  height: 40px;
-  border: 2px solid #121212;
-  border-radius: 50%;
-  position: fixed;
-  pointer-events: none;
-  z-index: 9998;
-  transform: translate(-50%, -50%);
-  transition: width 0.3s, height 0.3s, background-color 0.3s, border-color 0.3s;
-}
-.cursor-hover .cursor-dot {
-  width: 12px;
-  height: 12px;
-  background-color: #121212;
-}
-.cursor-hover .cursor-outline {
-  width: 60px;
-  height: 60px;
-  border-color: #d8f231;
-  background-color: rgba(216, 242, 49, 0.18);
-}
+/* Component classes live in @layer components so Tailwind utilities
+   (e.g. bg-brand-lime) can override them — unlayered CSS would always win. */
+@layer components {
+  /* CUSTOM CURSOR STYLES */
+  .cursor-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #d8f231;
+    border: 1px solid #121212;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s, height 0.3s, background-color 0.3s;
+  }
+  .cursor-outline {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #121212;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s, height 0.3s, background-color 0.3s, border-color 0.3s;
+  }
+  .cursor-hover .cursor-dot {
+    width: 12px;
+    height: 12px;
+    background-color: #121212;
+  }
+  .cursor-hover .cursor-outline {
+    width: 60px;
+    height: 60px;
+    border-color: #d8f231;
+    background-color: rgba(216, 242, 49, 0.18);
+  }
 
-/* Marker Highlighter Effect */
-.highlight-mark {
-  position: relative;
-  z-index: 1;
-}
-.highlight-mark::after {
-  content: "";
-  position: absolute;
-  bottom: 2px;
-  left: -4px;
-  right: -4px;
-  height: 38%;
-  background-color: #d8f231;
-  z-index: -1;
-  border-radius: 4px;
-  transform: rotate(-1deg);
-  transition: height 0.3s ease;
-}
-.highlight-mark:hover::after {
-  height: 60%;
-}
+  /* Marker Highlighter Effect */
+  .highlight-mark {
+    position: relative;
+    z-index: 1;
+  }
+  .highlight-mark::after {
+    content: "";
+    position: absolute;
+    bottom: 2px;
+    left: -4px;
+    right: -4px;
+    height: 38%;
+    background-color: #d8f231;
+    z-index: -1;
+    border-radius: 4px;
+    transform: rotate(-1deg);
+    transition: height 0.3s ease;
+  }
+  .highlight-mark:hover::after {
+    height: 60%;
+  }
 
-/* Custom Line-Art Card Style */
-.line-card {
-  background-color: #ffffff;
-  border: 2.5px solid #121212;
-  border-radius: 1.5rem;
-  transition: box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.15s ease;
-  transform-style: preserve-3d;
-}
-.line-card:hover {
-  box-shadow: 0px 8px 0px 0px #121212;
-}
+  /* Custom Line-Art Card Style */
+  .line-card {
+    background-color: #ffffff;
+    border: 2.5px solid #121212;
+    border-radius: 1.5rem;
+    transition: box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.15s ease;
+    transform-style: preserve-3d;
+  }
+  .line-card:hover {
+    box-shadow: 0px 8px 0px 0px #121212;
+  }
 
-/* Spotlight effect inside card */
-.card-spotlight {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(
-    circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-    rgba(216, 242, 49, 0.2) 0%,
-    transparent 60%
-  );
-  opacity: 0;
-  transition: opacity 0.3s;
-  pointer-events: none;
-  z-index: 1;
-  border-radius: 1.35rem;
-}
-.line-card:hover .card-spotlight {
-  opacity: 1;
-}
+  /* Spotlight effect inside card */
+  .card-spotlight {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(
+      circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+      rgba(216, 242, 49, 0.2) 0%,
+      transparent 60%
+    );
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    z-index: 1;
+    border-radius: 1.35rem;
+  }
+  .line-card:hover .card-spotlight {
+    opacity: 1;
+  }
 
-/* Segmented Progress Lines */
-.segmented-bar-item {
-  height: 6px;
-  flex: 1;
-  border-radius: 999px;
-  background-color: #e5e7eb;
-  transition: all 0.3s ease;
-}
-.segmented-bar-item.active {
-  background-color: #d8f231;
-  border: 1px solid #121212;
-  box-shadow: 0 0 8px rgba(216, 242, 49, 0.4);
+  /* Segmented Progress Lines */
+  .segmented-bar-item {
+    height: 6px;
+    flex: 1;
+    border-radius: 999px;
+    background-color: #e5e7eb;
+    transition: all 0.3s ease;
+  }
+  .segmented-bar-item.active {
+    background-color: #d8f231;
+    border: 1px solid #121212;
+    box-shadow: 0 0 8px rgba(216, 242, 49, 0.4);
+  }
+
+  /* Typing cursor */
+  .typing-cursor::after {
+    content: "|";
+    animation: blink 1s step-end infinite;
+    margin-left: 2px;
+  }
+
+  /* Float animation */
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+  .animate-float-delayed {
+    animation: float 5s ease-in-out 1s infinite;
+  }
+
+  /* Wiggle animation on hover for avatar card */
+  .avatar-wiggle-box {
+    transition: transform 0.3s ease;
+  }
+  .line-card:hover .avatar-wiggle-box,
+  .avatar-wiggle-box:hover {
+    animation: wiggle 0.7s ease-in-out infinite;
+  }
+
+  /* Scroll Reveal Animation */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Toast Notification */
+  .toast {
+    animation: toast-in 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
 }
 
 /* Scrollbar */
@@ -142,19 +186,12 @@ body {
   border-radius: 4px;
 }
 
-/* Typing cursor */
-.typing-cursor::after {
-  content: "|";
-  animation: blink 1s step-end infinite;
-  margin-left: 2px;
-}
+/* Keyframes */
 @keyframes blink {
   50% {
     opacity: 0;
   }
 }
-
-/* Float animation */
 @keyframes float {
   0% {
     transform: translateY(0px) rotate(0deg);
@@ -166,14 +203,6 @@ body {
     transform: translateY(0px) rotate(0deg);
   }
 }
-.animate-float {
-  animation: float 4s ease-in-out infinite;
-}
-.animate-float-delayed {
-  animation: float 5s ease-in-out 1s infinite;
-}
-
-/* Wiggle animation on hover for avatar card */
 @keyframes wiggle {
   0%,
   100% {
@@ -191,29 +220,6 @@ body {
   80% {
     transform: rotate(4deg) scale(1.02);
   }
-}
-.avatar-wiggle-box {
-  transition: transform 0.3s ease;
-}
-.line-card:hover .avatar-wiggle-box,
-.avatar-wiggle-box:hover {
-  animation: wiggle 0.7s ease-in-out infinite;
-}
-
-/* Scroll Reveal Animation */
-.reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.reveal.active {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Toast Notification */
-.toast {
-  animation: toast-in 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 @keyframes toast-in {
   from {

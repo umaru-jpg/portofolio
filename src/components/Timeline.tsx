@@ -17,7 +17,7 @@ export default function Timeline() {
       <div className="space-y-4">
         {timelineData.map((item) => (
           <div
-            key={item.year}
+            key={item.id}
             className="line-card flat-card p-6 bg-white hover:bg-neutral-50 transition-all reveal group interactive"
           >
             <div className="card-spotlight" />

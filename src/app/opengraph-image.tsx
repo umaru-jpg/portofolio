@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Umar Al Idrus — Full-Stack Software Developer";
+export const alt = "Umar Al Idrus — AI Native Engineer";
 export const size = {
   width: 1200,
   height: 630,
@@ -52,7 +52,7 @@ export default function Image() {
           </div>
         </div>
         <div style={{ fontSize: 30, fontWeight: 600, color: "#525252" }}>
-          Full-Stack Software Developer
+          AI Native Engineer
         </div>
       </div>
     ),

@@ -24,9 +24,9 @@ const spaceMono = Space_Mono({
 
 // Ganti dengan URL domain asli, atau set env NEXT_PUBLIC_SITE_URL saat deploy.
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://umar.dev";
-const SITE_NAME = "Umar Al Idrus — Full-Stack Developer";
+const SITE_NAME = "Umar Al Idrus — AI Native Engineer";
 const SITE_DESCRIPTION =
-  "Portfolio Umar Al Idrus — Full-Stack Software Developer. Membangun aplikasi web & mobile yang rapi, cepat, dan terstruktur: arsitektur API terpisah, manajemen database presisi, dan antarmuka yang efisien.";
+  "Portfolio Umar Al Idrus — AI Native Engineer. Membangun aplikasi web & mobile yang rapi, cepat, dan terstruktur — dari ide hingga produksi, disusun bersama AI di setiap langkah.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   keywords: [
     "Umar Al Idrus",
-    "Full-Stack Developer",
+    "AI Native Engineer",
     "Software Engineer",
     "Portfolio",
     "React",
@@ -72,7 +72,7 @@ const jsonLd = {
   "@type": "Person",
   name: "Umar Al Idrus",
   url: SITE_URL,
-  jobTitle: "Full-Stack Software Developer",
+  jobTitle: "AI Native Engineer",
   description: SITE_DESCRIPTION,
   email: "mailto:umaruidrus1@gmail.com",
   // TODO: setelah profil GitHub/LinkedIn asli diketahui, tambahkan di sini:

@@ -4,7 +4,6 @@ const NAV_LINKS = [
   { href: "#about", label: "About" },
   { href: "#timeline", label: "Experience" },
   { href: "#projects", label: "Projects" },
-  { href: "#stack", label: "Tech Stack" },
 ];
 
 export default function Navbar() {

@@ -46,9 +46,6 @@ export default function TerminalSection() {
               <span className="w-3.5 h-3.5 rounded-full bg-red-400 border border-brand-dark" />
               <span className="w-3.5 h-3.5 rounded-full bg-yellow-400 border border-brand-dark" />
               <span className="w-3.5 h-3.5 rounded-full bg-emerald-400 border border-brand-dark" />
-              <span className="font-mono text-xs font-bold text-neutral-500 ml-2">
-                umar-dev-manifesto ~ zsh
-              </span>
             </div>
 
             <div className="flex items-center gap-2 font-mono text-xs">
@@ -67,9 +64,7 @@ export default function TerminalSection() {
 
           {/* Code output box */}
           <div className="bg-neutral-900 border-2 border-brand-dark rounded-xl p-5 font-mono text-xs sm:text-sm text-neutral-200 overflow-x-auto min-h-[180px] flex flex-col shadow-inner">
-            <div className="text-neutral-500 mb-2">
-              {"// umar.app — data loaded from db.sql"}
-            </div>
+
             <pre className="font-mono leading-relaxed">
               <span className="text-purple-400">const</span> codes = [72, 73,
               82, 69, 32, 77, 69, 32, 78, 79, 87];{"\n\n"}
@@ -103,10 +98,7 @@ export default function TerminalSection() {
 
             {/* Terminal footer info */}
             <div className="flex flex-wrap items-center justify-between pt-3 text-xs border-t border-neutral-800 text-neutral-400 mt-4 gap-2">
-              <span className="flex items-center gap-1.5">
-                <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                Short, Clear &amp; Executable Philosophy
-              </span>
+              
               <span className="text-brand-lime font-bold">
                 JavaScript • Node.js
               </span>

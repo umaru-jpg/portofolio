@@ -4,13 +4,13 @@ export default function Footer() {
       <div>© 2026 Umar Al Idrus. All rights reserved.</div>
       <div className="flex items-center gap-5 font-bold text-brand-dark">
         <a
-          href="#"
+          href="https://github.com/umaru-jpg"
           className="hover:underline hover:text-brand-lime transition-colors interactive"
         >
           GitHub
         </a>
         <a
-          href="#"
+          href="https://www.linkedin.com/in/umar-al-idrus-815430426/"
           className="hover:underline hover:text-brand-lime transition-colors interactive"
         >
           LinkedIn

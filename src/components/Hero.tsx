@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowDownRight, Terminal } from "lucide-react";
 
-const TYPING_TEXT = "Full-Stack Software Developer";
+const TYPING_TEXT = "AI Native Engineer";
 
 export default function Hero() {
   const [typed, setTyped] = useState("");
@@ -45,12 +45,10 @@ export default function Hero() {
         </h1>
 
         <p className="text-neutral-700 font-medium text-base sm:text-lg leading-relaxed max-w-xl">
-          Saya membangun{" "}
-          <strong className="text-brand-dark">
-            aplikasi web &amp; mobile yang rapi, cepat, dan terstruktur
-          </strong>
-          . Berfokus pada arsitektur API terpisah, manajemen database presisi,
-          serta antarmuka yang efisien.
+          Seorang <strong className="text-brand-dark">AI Native Engineer</strong>{" "}
+          yang membangun aplikasi web &amp; mobile yang rapi, cepat, dan
+          terstruktur — dari ide hingga produksi, disusun bersama AI di setiap
+          langkah.
         </p>
 
         <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -87,7 +85,7 @@ export default function Hero() {
             {/* Wiggle avatar */}
             <div
               className="w-40 h-40 mx-auto relative avatar-wiggle-box cursor-pointer"
-              title="Hover me!"
+              title="Hello!"
             >
               <svg
                 viewBox="0 0 200 200"
@@ -166,16 +164,11 @@ export default function Hero() {
                 Umar Al Idrus
               </div>
               <p className="text-xs font-mono text-neutral-500 mt-0.5">
-                Software Developer @ Indonesia
+                AI Native Engineer @ Indonesia
               </p>
             </div>
 
             <div className="pt-3 border-t-2 border-neutral-100 flex items-center justify-between font-mono text-xs">
-              <span className="text-neutral-500">System Status:</span>
-              <span className="bg-brand-lime px-2.5 py-0.5 rounded-full border border-brand-dark font-bold text-black shadow-lime-glow flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-black animate-ping" />
-                Available for Projects
-              </span>
             </div>
           </div>
         </div>
